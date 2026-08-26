@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pragadeesh S — IT Student Portfolio</title>
+  <meta name="description" content="Pragadeesh S is an Information Technology student specializing in programming, web development, and UI/UX design. Explore projects, skills, and get in contact.">
+  <meta name="author" content="Pragadeesh S">
+  <meta property="og:title" content="Pragadeesh S — IT Student Portfolio">
+  <meta property="og:description" content="Explore the portfolio of Pragadeesh S — Information Technology student passionate about technology and development.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pragadeesh.dev/">
+  <link rel="canonical" href="https://pragadeesh.dev/">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Skip to main content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <nav class="container nav-wrapper" aria-label="Primary navigation">
+      <a href="index.html" class="nav-logo">Pragadeesh<span>.</span></a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ============ MAIN ============ -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <!-- Animated background orbs -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="orb"></div>
+        <div class="orb"></div>
+        <div class="orb"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-greeting reveal-up">Hello, I'm</p>
+        <h1 id="hero-heading" class="hero-name reveal-up">Pragadeesh S</h1>
+        <p class="hero-role reveal-up">Information Technology Student</p>
+        <p class="hero-desc reveal-up">
+          Passionate about technology and innovation. I build responsive web applications,
+          design user-friendly interfaces, and develop efficient solutions using modern technologies.
+          Currently exploring full-stack development and UI/UX design.
+        </p>
+        <div class="hero-ctas reveal-up">
+          <a href="projects.html" class="btn btn-primary">View My Work</a>
+          <a href="contact.html" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="mouse"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- Skills Preview Section -->
+    <section class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <p class="section-label reveal">What I Do</p>
+        <h2 id="skills-heading" class="section-title reveal">Skills & Technologies</h2>
+
+        <div class="skills-grid stagger">
+          <article class="skill-card glass-card">
+            <span class="skill-icon" aria-hidden="true">C</span>
+            <h3 class="skill-name">C Programming</h3>
+          </article>
+          <article class="skill-card glass-card">
+            <span class="skill-icon" aria-hidden="true">☕</span>
+            <h3 class="skill-name">Java</h3>
+          </article>
+          <article class="skill-card glass-card">
+            <span class="skill-icon" aria-hidden="true">🐍</span>
+            <h3 class="skill-name">Python</h3>
+          </article>
+          <article class="skill-card glass-card">
+            <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+            <h3 class="skill-name">HTML5/CSS3</h3>
+          </article>
+          <article class="skill-card glass-card">
+            <span class="skill-icon" aria-hidden="true">JS</span>
+            <h3 class="skill-name">JavaScript</h3>
+          </article>
+          <article class="skill-card glass-card">
+            <span class="skill-icon" aria-hidden="true">⚛️</span>
+            <h3 class="skill-name">React</h3>
+          </article>
+          <article class="skill-card glass-card">
+            <span class="skill-icon" aria-hidden="true">📦</span>
+            <h3 class="skill-name">Node.js</h3>
+          </article>
+          <article class="skill-card glass-card">
+            <span class="skill-icon" aria-hidden="true">🎨</span>
+            <h3 class="skill-name">Figma</h3>
+          </article>
+          <article class="skill-card glass-card">
+            <span class="skill-icon" aria-hidden="true">&#9881;</span>
+            <h3 class="skill-name">Git & GitHub</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <p class="section-label reveal">Portfolio</p>
+        <h2 id="featured-heading" class="section-title reveal">Featured Projects</h2>
+        <p class="section-desc reveal">A selection of recent work showcasing front-end development, responsive layouts, and accessible design.</p>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card reveal-scale">
+            <p class="project-number">01</p>
+            <h3 class="project-title">E-Commerce Landing Page</h3>
+            <p class="project-desc">A fully responsive e-commerce landing page with product grid, cart functionality, and smooth animations built with HTML, CSS, and JavaScript.</p>
+            <ul class="project-techs">
+              <li class="tech-tag">HTML5</li>
+              <li class="tech-tag">CSS3</li>
+              <li class="tech-tag">JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of E-Commerce Landing Page">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-label="View source code for E-Commerce Landing Page">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal-scale">
+            <p class="project-number">02</p>
+            <h3 class="project-title">Weather Dashboard</h3>
+            <p class="project-desc">An interactive weather dashboard that fetches real-time data from a public API, featuring dynamic backgrounds and 7-day forecasts.</p>
+            <ul class="project-techs">
+              <li class="tech-tag">JavaScript</li>
+              <li class="tech-tag">REST API</li>
+              <li class="tech-tag">CSS3</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Weather Dashboard">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-label="View source code for Weather Dashboard">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal-scale">
+            <p class="project-number">03</p>
+            <h3 class="project-title">Task Management App</h3>
+            <p class="project-desc">A drag-and-drop task manager with local storage persistence, category filters, and priority levels for efficient project tracking.</p>
+            <ul class="project-techs">
+              <li class="tech-tag">HTML5</li>
+              <li class="tech-tag">CSS3</li>
+              <li class="tech-tag">JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Task Management App">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-label="View source code for Task Management App">GitHub</a>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top: var(--space-lg);" class="reveal-up">
+          <a href="projects.html" class="btn btn-outline">View All Projects</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-text">&copy; 2026 Pragadeesh S. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">&#8679;</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

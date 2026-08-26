@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6366F1">
+  <title>Projects — Pragadeesh S</title>
+  <meta name="description" content="Browse Pragadeesh S web development projects — responsive websites, interactive apps, and accessible front-end builds.">
+  <meta name="author" content="Pragadeesh S">
+  <meta name="keywords" content="Pragadeesh S, projects, portfolio, web development, JavaScript, React, HTML, CSS">
+  <meta property="og:title" content="Projects — Pragadeesh S">
+  <meta property="og:description" content="Browse a collection of web development projects by Pragadeesh S.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pragadeesh.dev/projects.html">
+  <meta property="og:image" content="https://pragadeesh.dev/images/og-image.jpg">
+  <link rel="canonical" href="https://pragadeesh.dev/projects.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <nav class="container nav-wrapper" aria-label="Primary navigation">
+      <a href="index.html" class="nav-logo">Pragadeesh<span>.</span></a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ============ MAIN ============ -->
+  <main id="main-content">
+
+    <!-- Page Header -->
+    <section class="section" style="padding-top: 8rem;" aria-labelledby="projects-heading">
+      <div class="container">
+        <p class="section-label reveal">Portfolio</p>
+        <h1 id="projects-heading" class="section-title reveal">My Projects</h1>
+        <p class="section-desc reveal">A curated collection of projects that showcase my skills in programming, web development, and problem-solving.</p>
+
+        <!-- Category Filters -->
+        <div class="filters reveal" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="html-css" aria-pressed="false">HTML/CSS</button>
+          <button class="filter-btn" data-filter="javascript" aria-pressed="false">JavaScript</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+
+          <article class="project-card glass-card reveal-scale" data-category="html-css">
+            <p class="project-number">01</p>
+            <h2 class="project-title">E-Commerce Landing Page</h2>
+            <p class="project-desc">A fully responsive e-commerce landing page with a product grid, hero banner, and call-to-action sections. Built with a mobile-first approach and smooth CSS transitions.</p>
+            <ul class="project-techs">
+              <li class="tech-tag">HTML5</li>
+              <li class="tech-tag">CSS3</li>
+              <li class="tech-tag">Responsive</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of E-Commerce Landing Page">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-label="View source code for E-Commerce Landing Page">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal-scale" data-category="javascript">
+            <p class="project-number">02</p>
+            <h2 class="project-title">Weather Dashboard</h2>
+            <p class="project-desc">An interactive weather dashboard that fetches real-time data from a public API. Features dynamic backgrounds, a 7-day forecast, and geolocation support.</p>
+            <ul class="project-techs">
+              <li class="tech-tag">JavaScript</li>
+              <li class="tech-tag">REST API</li>
+              <li class="tech-tag">CSS3</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Weather Dashboard">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-label="View source code for Weather Dashboard">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal-scale" data-category="javascript">
+            <p class="project-number">03</p>
+            <h2 class="project-title">Task Management App</h2>
+            <p class="project-desc">A drag-and-drop task manager with local storage persistence, category filters, and priority levels for efficient project tracking and daily workflow.</p>
+            <ul class="project-techs">
+              <li class="tech-tag">HTML5</li>
+              <li class="tech-tag">CSS3</li>
+              <li class="tech-tag">JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Task Management App">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-label="View source code for Task Management App">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal-scale" data-category="html-css">
+            <p class="project-number">04</p>
+            <h2 class="project-title">Restaurant Website</h2>
+            <p class="project-desc">A multi-section restaurant website with a menu display, reservation form, gallery, and responsive navigation. Focuses on visual storytelling and appetizing design.</p>
+            <ul class="project-techs">
+              <li class="tech-tag">HTML5</li>
+              <li class="tech-tag">CSS3</li>
+              <li class="tech-tag">Responsive</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Restaurant Website">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-label="View source code for Restaurant Website">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal-scale" data-category="javascript">
+            <p class="project-number">05</p>
+            <h2 class="project-title">Quiz Application</h2>
+            <p class="project-desc">An interactive quiz app with multiple categories, score tracking, timer functionality, and a results summary. Data-driven questions loaded from a JSON structure.</p>
+            <ul class="project-techs">
+              <li class="tech-tag">JavaScript</li>
+              <li class="tech-tag">HTML5</li>
+              <li class="tech-tag">CSS3</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Quiz Application">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-label="View source code for Quiz Application">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal-scale" data-category="html-css">
+            <p class="project-number">06</p>
+            <h2 class="project-title">Creative Agency Portfolio</h2>
+            <p class="project-desc">A visually rich portfolio site for a creative agency featuring animated sections, a project showcase grid, and a sleek dark theme with glassmorphism effects.</p>
+            <ul class="project-techs">
+              <li class="tech-tag">HTML5</li>
+              <li class="tech-tag">CSS3</li>
+              <li class="tech-tag">Animations</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Creative Agency Portfolio">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-label="View source code for Creative Agency Portfolio">GitHub</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-text">&copy; 2026 Pragadeesh S. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">&#8679;</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
